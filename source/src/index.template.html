@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project AGAP · Interactive Simulation</title>
+<link rel="icon" type="image/png" href="%%FAVICON%%">
+<style>/*CSS*/</style></head>
+<body>
+<div class="loading" id="loading"><img class="load-logo" src="%%LOGO%%" alt="AGAP logo"><div class="spin" style="border-color:#c9dcf7;border-top-color:#0b5fd9"></div>Loading Project AGAP model…</div>
+<div id="app">
+  <header class="top">
+    <div class="logo"><img class="logo-img" src="%%LOGO%%" alt="AGAP logo">AGAP <small>Interactive Simulation</small></div>
+    <nav class="tabs">
+      <div class="tab on" data-tab="walk" data-ico="play">Process Walkthrough</div>
+      <div class="tab" data-tab="explode" data-ico="expand">Exploded View</div>
+      <div class="tab" data-tab="measure" data-ico="ruler">Measurements</div>
+    </nav>
+    <div class="tright">
+      <div class="tg on" id="tgPhone" title="Show or hide the app phone (P)"></div>
+      <div class="tg" id="tgFull" title="Hide all panels (F). Show panels from the play bar or press Esc"></div>
+      <div class="tg on" id="tgCam" title="Camera follows the action automatically"></div>
+      <div class="tg on" id="tgTour" title="Starts a looping tour after 60 s without input"></div>
+      <div class="tg" id="tgLow" title="Low graphics: no soft shadows, normal resolution. For slower computers"></div>
+      <div class="tg" id="tgReset" title="Restart the current scenario or tab"></div>
+    </div>
+  </header>
+  <aside class="left" id="left"></aside>
+  <main id="stage"><div id="fade"></div>
+    <canvas id="view" tabindex="0"></canvas>
+    <div class="ovl" id="ovl"></div>
+    <div class="ovl" id="tags"></div>
+    <div class="toast" id="toast" role="status"></div>
+  </main>
+  <aside class="right" id="right"></aside>
+  <footer class="bot" id="bot"></footer>
+</div>
+<script>/*MODEL*/</script>
+<script>/*JS*/</script>
+</body></html>

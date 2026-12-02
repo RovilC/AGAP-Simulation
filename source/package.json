@@ -1,0 +1,1 @@
+{"name":"agap-simulation","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"lucide-static":"^0.460.0","three":"0.170.0"},"devDependencies":{"esbuild":"0.24.0"}}
